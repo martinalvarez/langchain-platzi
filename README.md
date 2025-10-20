@@ -1,0 +1,2 @@
+# langchain-platzi
+Learning langchain
